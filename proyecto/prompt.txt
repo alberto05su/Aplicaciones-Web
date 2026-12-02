@@ -1,0 +1,40 @@
+Primer prompt:
+Hola, soy estudiante y tengo que hacer una página web sobre el Carnaval de Cádiz para clase de Aplicaciones Web usando HTML5 y CSS3. No soy experto, así que necesito que me guíes paso a paso de forma clara y sencilla, sin darme todo de golpe.
+
+Te resumo lo que me piden en el proyecto para que lo tengas en cuenta desde el principio:
+- Tengo que organizar los archivos en carpetas así: una carpeta principal llamada proyecto, dentro los archivos "index.html", "agrupaciones.html" y "prompts.txt", una subcarpeta "css" con "estilos.css" y una subcarpeta "img" con la imagen Gran_Teatro_Falla.jpg.
+- La web tiene que llevar una cabecera arriba fija que ponga "Examen AW — Alberto González Pérez" y un pie de página abajo también fijo con un degradado de color.
+- A la izquierda debe ir un menú con enlaces que cambien de aspecto al pasar el ratón por encima (efecto hover). Los enlaces son: "Carnaval Cádiz", "Google", "Mi Google Drive" (para poner el enlace a mi carpeta de prácticas) y "Agrupaciones (2ª web)" (que llevará a la segunda página).
+- En el centro tiene que haber 3 cajas puestas una al lado de la otra con bordes y un pequeño pie debajo de cada una:
+  Caja 1: Un texto sobre el origen y la historia del Carnaval de Cádiz, y abajo su pie que diga "Pie de caja 1".
+  Caja 2: La foto "Gran_Teatro_Falla.jpg" centrada y sin deformarse, y abajo su pie que diga "Gran Teatro Falla".
+  Caja 3: Una tabla de 5 columnas para los días de la semana (Lun, Mar, Mié, Jue, Vie), con una fila para las modalidades (Coros, Comp., Chirig., Cuart., Final), otra fila con horas (20:00, 20:30, 20:30, 21:00, 22:00) y una cuarta fila abajo donde las 5 celdas estén unidas en una sola y centrada que diga "Pie de tabla combinado (colspan="5")". Debajo de la tabla va el pie de la caja que dice "Pie de caja 3".
+- Muy importante para mi nota: el profesor pide que TODO el código HTML y CSS esté comentado por ti explicando cada sección y qué hace cada regla importante.
+
+Para empezar con el PASO 1: dime exactamente qué carpetas y archivos tengo que crear ahora mismo en mi ordenador, y dame el código completo y comentado solo de "index.html" explicándome dónde va cada cosa. Cuando lo tenga listo te aviso para pasar al diseño con CSS.
+
+Segundo Prompt:
+Comenta solo lo que que sea estrictamente necesario y con vocabulario como para una persona que no tiene ni idea
+
+Tercer Prompt:
+Ya tengo creadas las carpetas y guardado el archivo "index.html" tal como me dijiste. 
+
+Vamos al PASO 2: necesito que me ayudes ahora con el archivo estilos.css dentro de la carpeta "css" para que la página se vea exactamente como me piden:
+1. Que la cabecera de arriba y el pie de página de abajo se queden siempre fijos en la pantalla aunque baje con el ratón, y que no tapen el contenido del medio.
+2. Que el pie de página fijo tenga un degradado lineal bonito con colores del Carnaval de Cádiz.
+3. Que el menú de enlaces quede a la izquierda y que al pasar el ratón por encima de cada enlace se note el efecto hover.
+4. Que las 3 cajas del centro salgan alineadas en horizontal (una al lado de la otra), con bordes definidos y con el pie de cada caja bien colocado abajo del todo.
+5. Que la foto del Teatro Falla quede centrada y ajustada a su caja sin estirarse ni deformarse.
+6. Que la tabla de la tercera caja tenga los bordes limpios, que la primera columna (la del Lunes) resalte con otro color de fondo para destacarla, y que la última fila unida quede bien centrada.
+
+Por favor, dame el código de "estilos.css" paso a paso, con comentarios claros en cada bloque explicando para qué sirve cada regla, y dime cómo comprobar que el HTML lo está cargando bien.
+
+Cuarto Prompt:
+(Con una imagen que le había enviado de la página tal y como estaba hecha)
+Viéndolo así el fondo según lo solicitado en el examen debe ser oscuro con el color de letra blanco las cajas no deberían ocupar hasta el final de la página vamos a solucionarlo tanto en index.html como en agrupaciones.html
+
+Quinto Prompt:
+Aqui esta la vista luego de haber hecho los cambios lo que si me estoy dando cuenta es que no existe forma de volver a index.html una vez entrado a agrupaciones.html, vamos a generar un apartado en la izquierda de la página que se llame "Inicio" y nos redirija al index.html
+
+Sexto Prompt:
+Esta perfecto la página se ha añadido el botón y nos redirige al html por  último y para subir nota el profesor pide que le implementemos un diseño para adaptar el contenido a una página para móviles (@media queries) y que se cree una segunda página html que se enlace a esta misma

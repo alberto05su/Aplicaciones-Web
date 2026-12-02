@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<!-- Dice al navegador que esta página usa HTML5 -->
+<html lang="es">
+
+<head>
+    <!-- Información de la página que no se ve en pantalla -->
+    <meta charset="UTF-8"> <!-- Permite que se vean bien las tildes y la ñ -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Hace que el móvil use su ancho real de pantalla y active el diseño móvil -->
+    <title>Carnaval de Cádiz</title> <!-- Nombre que sale en la pestaña del navegador -->
+    <link rel="stylesheet" href="css/estilos.css"> <!-- Conecta esta página con el archivo de diseño (CSS) -->
+</head>
+
+<body>
+
+    <!-- CABECERA: la parte de arriba de la página -->
+    <header>
+        <h1>Examen AW — Alberto González Pérez</h1>
+    </header>
+
+    <!-- Este bloque junta el menú y las cajas para poder ponerlos uno al lado del otro -->
+    <div class="contenedor">
+
+        <!-- MENÚ de la izquierda -->
+        <nav class="menu">
+            <ul>
+                <!-- target="_blank" hace que el enlace se abra en una pestaña nueva -->
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="https://es.wikipedia.org/wiki/Carnaval_de_C%C3%A1diz" target="_blank">Carnaval Cádiz</a></li>
+                <li><a href="https://www.google.com" target="_blank">Google</a></li>
+                <li><a href="https://drive.google.com/drive/folders/1OyTmGltWm8ytpE7RANeVoLRk2m7CDYP7?usp=drive_link" target="_blank">Mi Google Drive</a></li>
+                <li><a href="agrupaciones.html">Agrupaciones (2ª web)</a></li>
+            </ul>
+        </nav>
+
+        <!-- ZONA CENTRAL: aquí van las 3 cajas -->
+        <main class="cajas">
+
+            <!-- CAJA 1: texto -->
+            <article class="caja">
+                <div class="caja-contenido">
+                    <h2>Origen e historia</h2>
+                    <p>
+                        El Carnaval de Cádiz nace de las fiestas de invierno
+                        que se celebraban en la ciudad hace siglos, con
+                        influencia de los comerciantes genoveses y del
+                        carnaval veneciano. Cádiz era un puerto abierto al
+                        comercio y a las ideas, y el pueblo usaba esta fiesta
+                        para criticar con humor la política y la sociedad.
+                    </p>
+                    <p>
+                        Durante la dictadura franquista estuvo prohibido y
+                        sobrevivió con el nombre de "Fiestas Típicas
+                        Gaditanas". Al llegar la democracia recuperó su
+                        fuerza y en 1980 fue declarado Fiesta de Interés
+                        Turístico Internacional. Hoy destacan sus
+                        agrupaciones (coros, comparsas, chirigotas y
+                        cuartetos) y el concurso del Gran Teatro Falla.
+                    </p>
+                </div>
+                <p class="pie-caja">Pie de caja 1</p>
+            </article>
+
+            <!-- CAJA 2: imagen -->
+            <article class="caja">
+                <div class="caja-contenido">
+                    <!-- alt es el texto que se muestra si la imagen no carga -->
+                    <img src="img/Gran_Teatro_Falla.jpg" alt="Gran Teatro Falla de Cádiz">
+                </div>
+                <p class="pie-caja">Gran Teatro Falla</p>
+            </article>
+
+            <!-- CAJA 3: tabla -->
+            <article class="caja">
+                <div class="caja-contenido">
+                    <!-- tr = fila, th = celda de título, td = celda normal -->
+                    <table>
+                        <tr>
+                            <th>Lun</th>
+                            <th>Mar</th>
+                            <th>Mié</th>
+                            <th>Jue</th>
+                            <th>Vie</th>
+                        </tr>
+                        <tr>
+                            <td>Coros</td>
+                            <td>Comp.</td>
+                            <td>Chirig.</td>
+                            <td>Cuart.</td>
+                            <td>Final</td>
+                        </tr>
+                        <tr>
+                            <td>20:00</td>
+                            <td>20:30</td>
+                            <td>20:30</td>
+                            <td>21:00</td>
+                            <td>22:00</td>
+                        </tr>
+                        <tr>
+                            <!-- colspan="5" junta las 5 celdas en una sola -->
+                            <td colspan="5">Pie de tabla combinado (colspan="5")</td>
+                        </tr>
+                    </table>
+                </div>
+                <p class="pie-caja">Pie de caja 3</p>
+            </article>
+
+        </main>
+    </div>
+
+    <!-- PIE DE PÁGINA: la parte de abajo de la página -->
+    <footer>
+        <p>Carnaval de Cádiz · Proyecto de Aplicaciones Web</p>
+    </footer>
+
+</body>
+</html>
