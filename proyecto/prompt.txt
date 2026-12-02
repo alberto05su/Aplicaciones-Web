@@ -39,5 +39,5 @@ Aqui esta la vista luego de haber hecho los cambios lo que si me estoy dando cue
 Sexto Prompt:
 Esta perfecto la página se ha añadido el botón y nos redirige al html por  último y para subir nota el profesor pide que le implementemos un diseño para adaptar el contenido a una página para móviles (@media queries) y que se cree una segunda página html que se enlace a esta misma
 
-LINK DIRECTO A LA CONVERSACIÓN:
+LINK DIRECTO A LA CONVERSACIÓN DE CLAUDE:
 https://claude.ai/share/26730689-2c5e-4553-9526-e7e845662620
