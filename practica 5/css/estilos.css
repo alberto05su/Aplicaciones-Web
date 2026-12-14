@@ -1,0 +1,54 @@
+/* Ejercicio 5: tablas */
+
+body {
+    background-color: white;
+}
+
+table {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 12px;
+    font-weight: normal;
+    color: black;
+    margin: 0 auto;
+    text-align: center;
+    border: 1px solid #c0c0c0;
+    border-collapse: collapse;
+}
+
+caption {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 36px;
+    color: green;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+th {
+    background-color: #ffffb3;
+    color: #b8a000;
+    font-size: 18px;
+    font-weight: normal;
+    border-bottom: 1px solid #c0c0c0;
+}
+
+th, td {
+    padding: 10px 14px;
+}
+
+/* Clases para el color de fondo de las filas */
+.clara {
+    background-color: #eef3fb;
+}
+
+.oscura {
+    background-color: #d9e2f3;
+}
+
+/* Bordes para distinguir las celdas unidas */
+td[colspan], td[rowspan] {
+    border: 1px solid #c0c0c0;
+}
+
+p {
+    text-align: center;
+}
