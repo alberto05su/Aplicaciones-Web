@@ -1,0 +1,155 @@
+/* Ejercicio 6: maquetación con grid */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    margin: 0;
+    font-family: "Times New Roman", Times, serif;
+    display: grid;
+    grid-template-columns: 4fr 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+        "cabecera  cabecera"
+        "menu      lateral"
+        "contenido lateral"
+        "pie       pie";
+    min-height: 100vh;
+}
+
+/* Cabecera */
+header {
+    grid-area: cabecera;
+    padding: 12px;
+    text-align: center;
+}
+
+header h1 {
+    display: inline-block;
+    margin: 0;
+    padding: 6px 24px;
+    background-color: #4caf50;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+}
+
+/* Menú */
+nav {
+    grid-area: menu;
+    background-color: #006400;
+}
+
+nav ul {
+    margin: 0;
+    padding: 6px;
+    list-style: none;
+}
+
+nav li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+nav a {
+    display: block;
+    padding: 4px 8px;
+    background-color: #087f08;
+    color: #ffff99;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #ffff99;
+    color: #006400;
+}
+
+/* Contenido */
+section {
+    grid-area: contenido;
+    padding: 20px 5%;
+    background-color: #d4f4a4;
+    font-family: Verdana, Arial, sans-serif;
+}
+
+section h1 {
+    margin-top: 0;
+    color: #556b2f;
+    font-size: 24px;
+    text-align: center;
+}
+
+article h2 {
+    color: #4b0082;
+    font-size: 16px;
+}
+
+p.texto {
+    padding: 16px;
+    background-color: white;
+    border: 3px solid #40e0f0;
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+/* Lateral */
+aside {
+    grid-area: lateral;
+    padding: 24px 12px;
+    background-color: #f5ccf5;
+}
+
+div#publicidad {
+    padding: 10px;
+    background-color: white;
+    border: 3px solid blue;
+}
+
+div#publicidad h3 {
+    margin-top: 0;
+    font-size: 16px;
+}
+
+div#publicidad h2 {
+    text-align: center;
+}
+
+p.anuncio {
+    margin: 12px;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+/* Pie */
+footer {
+    grid-area: pie;
+    padding: 12px;
+    background-color: #bbf1f5;
+    text-align: center;
+}
+
+p.pie {
+    color: blue;
+    font-size: 14px;
+}
+
+p.pie a {
+    color: #006400;
+}
+
+/* Pantallas pequeñas: una sola columna */
+@media (max-width: 700px) {
+    body {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "cabecera"
+            "menu"
+            "contenido"
+            "lateral"
+            "pie";
+    }
+}
