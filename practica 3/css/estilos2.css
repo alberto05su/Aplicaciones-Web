@@ -1,0 +1,58 @@
+/* Ejercicio 3: página secundaria (menú horizontal) */
+
+body {
+    background-color: #f8f8c4;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    width: 80%;
+    margin: 30px auto;
+    font-size: 36px;
+    font-weight: bold;
+    color: red;
+    text-align: center;
+    background-color: black;
+    border-top: 1px solid royalblue;
+    border-bottom: 1px solid royalblue;
+}
+
+nav {
+    overflow: hidden; /* El alto se adapta al contenido */
+    background-color: #d6d6d6;
+    border: 1px solid black;
+}
+
+nav ul {
+    list-style: none; /* Quita los puntos de la lista */
+    margin: 0 10px 0 10px;
+    padding: 0;
+}
+
+nav ul li {
+    float: left; /* Coloca los elementos en horizontal */
+    margin-left: 10px;
+}
+
+/* Enlaces: siempre en el orden link, visited, hover */
+a:link {
+    display: block;
+    padding: 10px;
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:visited {
+    display: block;
+    padding: 10px;
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    background-color: red;
+    color: white;
+}

@@ -1,0 +1,59 @@
+/* Ejercicio 3: página principal (menú vertical) */
+
+body {
+    background-color: #e8e8e8;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    width: 80%;
+    margin: 30px auto;
+    font-size: 36px;
+    font-weight: bold;
+    color: darkblue;
+    text-align: center;
+    background-color: white;
+    border-top: 1px solid royalblue;
+    border-bottom: 1px solid royalblue;
+}
+
+nav {
+    overflow: hidden; /* El alto se adapta al contenido */
+    width: 180px;
+    padding: 10px 0 25px 0;
+    background-color: #f5a9a9;
+    color: #74030a;
+    border: 3px solid #74030a;
+    border-radius: 25px;
+    box-shadow: 2px 2px 5px black;
+}
+
+nav ul {
+    list-style-type: circle; /* Se usa si la imagen no carga */
+    list-style-image: url("../imagenes/carpeta.gif"); /* Subir nota: imagen en lugar de círculo */
+    margin: 0 10px 0 10px;
+    padding-left: 30px;
+}
+
+nav ul li {
+    margin-top: 18px;
+}
+
+/* Enlaces: siempre en el orden link, visited, hover */
+a:link {
+    color: blue;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:visited {
+    color: blue;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: white;
+    text-decoration: underline;
+}
