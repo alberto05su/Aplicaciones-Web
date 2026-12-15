@@ -1,0 +1,43 @@
+:root {
+  --gris: #708090;
+  --fondo: #f4f4f4;
+  --azul: #418eb6;
+  --azul-claro: #d0e8f7;
+  --error: #c62828;
+}
+
+body {
+  font-family: system-ui, Arial, sans-serif;
+  margin: 0;
+  padding: 0 1rem;
+  line-height: 1.5;
+  color: #222;
+}
+
+header, footer { text-align: center; }
+
+#alta {
+  max-width: 600px;
+  margin: 1.5rem auto;
+  padding: 1rem;
+  background: var(--fondo);
+  border: 2px solid var(--gris);
+}
+
+.campo { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin: .75rem 0; }
+.campo label { flex: 0 0 9rem; font-weight: bold; }  /* etiqueta a la izquierda */
+.campo input, .campo select, .campo textarea {
+  flex: 1 1 14rem; padding: .4rem; border: 1px solid var(--gris); font: inherit;
+}
+
+fieldset { border: 1px dotted #888; margin: 1rem 0; }
+fieldset label { margin-right: 1rem; }
+
+button {
+  padding: .6rem 1.2rem; background: #000; color: #fff; border: 0; border-radius: 10px;
+  font-weight: bold; cursor: pointer;
+}
+button:hover { background: var(--azul); color: var(--azul-claro); }
+
+:is(input, select, textarea, button):focus-visible { outline: 3px solid #2196f3; }
+input:user-invalid { border-color: var(--error); }  /* error: solo tras interactuar con el campo */
