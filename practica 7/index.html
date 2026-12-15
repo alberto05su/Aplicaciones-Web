@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formularios - Aplicaciones Web</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Formulario de alta</h1>
+    <p>Práctica de formularios HTML5 con validación del navegador (cap. 17).</p>
+  </header>
+
+  <main>
+    <form id="alta" action="procesar.php" method="post">
+      <fieldset>
+        <legend>Alta en el servicio</legend>
+
+        <div class="campo">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" autocomplete="given-name" required>
+        </div>
+
+        <div class="campo">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="nombre@ejemplo.es" autocomplete="email" required>
+        </div>
+
+        <div class="campo">
+          <label for="telefono">Teléfono</label>
+          <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}" title="9 números" placeholder="600123456">
+        </div>
+
+        <div class="campo">
+          <label for="nacimiento">Fecha de nacimiento</label>
+          <input type="date" id="nacimiento" name="nacimiento">
+        </div>
+
+        <div class="campo">
+          <label for="clave">Contraseña</label>
+          <input type="password" id="clave" name="clave" minlength="8" autocomplete="new-password" required>
+        </div>
+
+        <div class="campo">
+          <label for="pago">Forma de pago</label>
+          <select id="pago" name="pago">
+            <option value="visa" selected>Visa</option>
+            <option value="master">Mastercard</option>
+            <option value="transferencia">Transferencia</option>
+          </select>
+        </div>
+
+        <fieldset>
+          <legend>Estudios</legend>
+          <label><input type="checkbox" name="estudios" value="eso"> ESO</label>
+          <label><input type="checkbox" name="estudios" value="bach"> Bachillerato</label>
+          <label><input type="checkbox" name="estudios" value="fp" checked> Ciclos formativos</label>
+          <label><input type="checkbox" name="estudios" value="uni"> Universidad</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Contacto preferido</legend>
+          <label><input type="radio" name="contacto" value="correo" checked> Correo</label>
+          <label><input type="radio" name="contacto" value="telefono"> Teléfono</label>
+        </fieldset>
+
+        <div class="campo">
+          <label for="comentarios">Comentarios</label>
+          <textarea id="comentarios" name="comentarios" rows="5" cols="40" maxlength="500"></textarea>
+        </div>
+
+        <button type="submit">Darme de alta</button>
+        <button type="reset">Borrar</button>
+      </fieldset>
+    </form>
+  </main>
+
+  <footer>
+    <p>Aplicaciones Web · 2.º SMR</p>
+  </footer>
+</body>
+</html>
