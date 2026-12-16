@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MotoGP Multimedia</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>MotoGP Multimedia</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Vídeo: los mejores adelantamientos de 2026</h2>
+      <iframe src="https://www.youtube.com/embed/o4qqOqOP4kA" title="Los mejores adelantamientos de MotoGP 2026" width="560" height="315" allow="encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <p><a href="https://www.youtube.com/watch?v=o4qqOqOP4kA" target="_blank" rel="noopener noreferrer">Ver en YouTube</a></p>
+    </section>
+
+    <section>
+      <h2>Audio: una moto en marcha</h2>
+      <audio controls preload="metadata">
+        <source src="https://commons.wikimedia.org/wiki/Special:FilePath/Jawa250_motorbike_exhaust_sound.ogg" type="audio/ogg">
+        <p>Tu navegador no admite el elemento audio.</p>
+      </audio>
+      <p><small>Escape de una Jawa 250. Autor: Viktor Khodyeyev.
+        <a href="https://commons.wikimedia.org/wiki/File:Jawa250_motorbike_exhaust_sound.ogg">Ficha y licencia</a></small></p>
+    </section>
+
+    <section>
+      <h2>Fotos</h2>
+      <div class="carrusel" id="carrusel" tabindex="0" aria-label="Carrusel de fotos de motos">
+        <figure>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Honda_RC213V.jpg?width=960" alt="Moto Honda RC213V">
+          <figcaption>Honda RC213V · David87hercules · <a href="https://commons.wikimedia.org/wiki/File:Honda_RC213V.jpg">licencia</a></figcaption>
+        </figure>
+        <figure>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ducati_Desmosedici_GP3.jpg?width=960" alt="Ducati Desmosedici GP3 expuesta">
+          <figcaption>Ducati GP3 · Mostly Dans · <a href="https://commons.wikimedia.org/wiki/File:Ducati_Desmosedici_GP3.jpg">CC BY 2.0</a></figcaption>
+        </figure>
+        <figure>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Yamaha_YZR-M1_2008_VR.jpg?width=960" alt="Yamaha YZR-M1 de 2008 en un museo">
+          <figcaption>Yamaha YZR-M1 (2008) · Rikita · <a href="https://commons.wikimedia.org/wiki/File:Yamaha_YZR-M1_2008_VR.jpg">licencia</a></figcaption>
+        </figure>
+        <figure>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ducati_Desmosedici_GP8_at_EICMA_2008.jpg?width=960" alt="Ducati Desmosedici GP8 en un salón de la moto">
+          <figcaption>Ducati GP8 · Grantuking · <a href="https://commons.wikimedia.org/wiki/File:Ducati_Desmosedici_GP8_at_EICMA_2008.jpg">licencia</a></figcaption>
+        </figure>
+        <figure>
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2024_Yamaha_YZR-M1_of_Fabio_Quartararo_(4).jpg?width=960" alt="Yamaha YZR-M1 de 2024 con el número 20">
+          <figcaption>Yamaha YZR-M1 (2024) · Nickeldi · <a href="https://commons.wikimedia.org/wiki/File:2024_Yamaha_YZR-M1_of_Fabio_Quartararo_(4).jpg">licencia</a></figcaption>
+        </figure>
+      </div>
+      <p class="botones">
+        <button type="button" id="anterior">&#8592; Anterior</button>
+        <button type="button" id="siguiente">Siguiente &#8594;</button>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Práctica de Aplicaciones Web · 2.º SMR</p>
+  </footer>
+
+  <script>
+    const carrusel = document.getElementById("carrusel");
+    function mover(paso) {
+      const ancho = carrusel.clientWidth;
+      const total = carrusel.children.length;
+      const actual = Math.round(carrusel.scrollLeft / ancho);
+      carrusel.scrollTo({ left: ((actual + paso + total) % total) * ancho, behavior: "smooth" });
+    }
+    document.getElementById("anterior").addEventListener("click", () => mover(-1));
+    document.getElementById("siguiente").addEventListener("click", () => mover(1));
+  </script>
+</body>
+</html>
